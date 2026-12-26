@@ -1,9 +1,28 @@
-.cmp-teaser {}
+.cmp-teaser {
+    height: 100%;
+    padding: $spacing-lg;
+    border: 1px solid rgba($color-navy, 0.14);
+    border-radius: 0.375rem;
+    background: $color-off-white;
+}
 .cmp-teaser__image {}
-.cmp-teaser__content {}
+.cmp-teaser__content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
 .cmp-teaser__pretitle {}
-.cmp-teaser__title {}
+.cmp-teaser__title {
+    margin: 0 0 $spacing-sm;
+    color: $color-navy;
+}
 .cmp-teaser__title-link {}
-.cmp-teaser__description {}
+.cmp-teaser__description {
+    color: $color-text;
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
 .cmp-teaser__action-container {}
 .cmp-teaser__action-link {}

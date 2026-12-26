@@ -21,7 +21,15 @@ header.experiencefragment {
 
     .cmp-container {
         display: grid;
-        grid-template-columns: 4fr 1fr 1fr;
+        grid-template-columns: 2fr 3fr 1fr 1fr;
+        align-items: center;
+        gap: $spacing-md;
+    }
+
+    @media (max-width: 47.9375rem) {
+        .cmp-container {
+            grid-template-columns: 1fr;
+        }
     }
 
     //== Navigation
