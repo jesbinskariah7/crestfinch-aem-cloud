@@ -67,3 +67,14 @@ Note: there are significant architectural differences between AEM as a Cloud Ser
 - [Sling Mocks](https://sling.apache.org/documentation/development/sling-mock.html)
 - [Validating and Debugging using Dispatcher Tools](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/content-delivery/validation-debug)
 
+## Edgefold Financial project conventions
+
+- Build with AEM as a Cloud Service best practices. Prefer HTL, Sling Models, OSGi, Core Components, and existing project patterns over custom implementations.
+- Use HTML, CSS, and modern JavaScript for the frontend. Keep UI.frontend changes lightweight and AEM-compatible, and share reusable styles and behavior through appropriate client libraries.
+- Prefer a minimal, working MVP and publish usable work to GitHub early. Avoid speculative features and unnecessary dependencies or complexity.
+- Maintain at least one working example of each AEM topic implemented locally, such as a component, Sling Model, servlet, scheduler, OSGi service, client library, test, or Dispatcher rule.
+- Add appropriate unit, integration, or UI tests for new functionality and keep existing examples working.
+- Keep Adobe and third-party integrations extensible and replaceable. Use mock implementations when live service access is unavailable, and do not add dependencies until they are needed.
+- Never commit credentials, SDK binaries, proprietary material, or environment-specific secrets. Keep them outside Git and out of source, configuration, and test fixtures.
+- Explain significant implementation decisions and useful learning opportunities concisely, without expanding unrelated documentation.
+
