@@ -2,12 +2,9 @@
 //== XF Footer style, used on page template
 
 footer.experiencefragment {
-    padding: .5em 1em;
-    border-top: 1px solid $color-foreground;
-
-    @media (prefers-color-scheme: dark) {
-        border-color: $color-foreground-dark;
-    }
+    padding: $spacing-md;
+    border-top: 1px solid $color-navy;
+    background: $color-off-white;
 
     .cmp-separator__horizontal-rule {
         margin: 0;

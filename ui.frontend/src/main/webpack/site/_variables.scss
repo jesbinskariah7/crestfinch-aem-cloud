@@ -1,18 +1,30 @@
 
 //== Font
 
-$font-family:           "Helvetica Neue", Helvetica, Arial, sans-serif;
+$font-family:           -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 $font-size:             16px;
 $font-height:           1.5;
 
-//== Color
+//== Edgefold Financial color tokens
 
-// Normal mode
-$color-foreground:      #202020;
-$color-background:      #ECECEC;
-$color-link:            #2020E0;
+$color-navy:            #102D3E;
+$color-teal:            #00796F;
+$color-off-white:       #F4F7F8;
+$color-text:            #182B35;
 
-// Dark mode
-$color-foreground-dark: invert($color-foreground);
-$color-background-dark: invert($color-background);
-$color-link-dark:       invert($color-link);
+//== Semantic aliases
+
+$color-foreground:      $color-text;
+$color-background:      $color-off-white;
+$color-link:            $color-teal;
+
+//== Spacing and content widths
+
+$spacing-xs:            0.25rem;
+$spacing-sm:            0.5rem;
+$spacing-md:            1rem;
+$spacing-lg:            1.5rem;
+$spacing-xl:            2rem;
+$spacing-2xl:           3rem;
+$content-width:         75rem;
+$content-width-narrow:  48rem;

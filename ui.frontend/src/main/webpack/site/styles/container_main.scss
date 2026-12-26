@@ -2,5 +2,13 @@
 //== Container main content style, used on page template
 
 main.container {
-    padding: .5em 1em;
+    width: min(100%, #{$content-width});
+    margin-inline: auto;
+    padding: $spacing-xl $spacing-md;
+}
+
+@media (min-width: 48rem) {
+    main.container {
+        padding-inline: $spacing-xl;
+    }
 }
