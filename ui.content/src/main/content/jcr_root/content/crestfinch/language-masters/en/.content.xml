@@ -37,7 +37,7 @@
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Accounts"
                         sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="false"
+                        actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
                         textIsRich="true"
                         titleFromPage="false">
@@ -53,7 +53,7 @@
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Cards"
                         sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="false"
+                        actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
                         textIsRich="true"
                         titleFromPage="false">
@@ -69,7 +69,7 @@
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Loans"
                         sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="false"
+                        actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
                         textIsRich="true"
                         titleFromPage="false">
