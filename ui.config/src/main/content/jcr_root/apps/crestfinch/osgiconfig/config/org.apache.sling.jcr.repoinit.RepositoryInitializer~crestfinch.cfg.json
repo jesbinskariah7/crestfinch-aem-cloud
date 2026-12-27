@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/crestfinch",
+        "create path (nt:unstructured) /content/dam/crestfinch/jcr:content",
+        "set properties on /content/dam/crestfinch/jcr:content\n  set cq:conf{String} to /conf/crestfinch\n  set jcr:title{String} to \"Crestfinch Financial\"\nend"
+    ]
+}

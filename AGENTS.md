@@ -1,4 +1,4 @@
-# Edgefold Financial
+# Crestfinch Financial
 
 This is an AEM as a Cloud Service project using the Java stack.
 
@@ -67,7 +67,7 @@ Note: there are significant architectural differences between AEM as a Cloud Ser
 - [Sling Mocks](https://sling.apache.org/documentation/development/sling-mock.html)
 - [Validating and Debugging using Dispatcher Tools](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/content-delivery/validation-debug)
 
-## Edgefold Financial project conventions
+## Crestfinch Financial project conventions
 
 - Build with AEM as a Cloud Service best practices. Prefer HTL, Sling Models, OSGi, Core Components, and existing project patterns over custom implementations.
 - Use HTML, CSS, and modern JavaScript for the frontend. Keep UI.frontend changes lightweight and AEM-compatible, and share reusable styles and behavior through appropriate client libraries.

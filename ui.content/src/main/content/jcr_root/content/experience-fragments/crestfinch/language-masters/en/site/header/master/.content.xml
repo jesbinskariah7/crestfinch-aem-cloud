@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:tags="[]"
+        cq:template="/conf/crestfinch/settings/wcm/templates/xf-web-variation"
+        cq:xfMasterVariation="{Boolean}true"
+        cq:xfVariantType="web"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Header"
+        sling:resourceType="crestfinch/components/xfpage">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="crestfinch/components/container"
+            layout="simple">
+            <brand
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/text"
+                text="&lt;p>&lt;strong>Crestfinch Financial&lt;/strong>&lt;/p>"
+                textIsRich="true"/>
+            <navigation
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/navigation"
+                collectAllPages="false"
+                skipNavigationRoot="false"
+                structureDepth="1"
+                navigationRoot="/content/crestfinch/language-masters/en"
+                structureStart="2"/>
+            <languagenavigation
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/languagenavigation"
+                navigationRoot="/content/crestfinch/language-masters"
+                structureDepth="2"/>
+            <search
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/search"
+                searchRoot="/content/crestfinch/language-masters/en"/>
+        </root>
+    </jcr:content>
+</jcr:root>

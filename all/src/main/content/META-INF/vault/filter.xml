@@ -15,6 +15,6 @@
   ~ limitations under the License.
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <workspaceFilter version="1.0">
-    <filter root="/apps/edgefold-packages"/>
-    <filter root="/apps/edgefold-vendor-packages"/>
+    <filter root="/apps/crestfinch-packages"/>
+    <filter root="/apps/crestfinch-vendor-packages"/>
 </workspaceFilter>

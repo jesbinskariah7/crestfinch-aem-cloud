@@ -14,12 +14,12 @@
  |  limitations under the License.
 --><project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>com.edgefold</groupId>
-  <artifactId>edgefold-aem-cloud</artifactId>
+  <groupId>com.crestfinch</groupId>
+  <artifactId>crestfinch-aem-cloud</artifactId>
   <packaging>pom</packaging>
   <version>1.0.0-SNAPSHOT</version>
-  <name>Edgefold Financial</name>
-  <description>Edgefold Financial</description>
+  <name>Crestfinch Financial</name>
+  <description>Crestfinch Financial</description>
   <modules>
     <module>all</module>
     <module>core</module>
@@ -48,7 +48,7 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <aem.sdk.api>2026.11.29643.20261114T000343Z-261000</aem.sdk.api>
     <aemanalyser.version>1.7.12</aemanalyser.version>
-    <componentGroupName>Edgefold Financial</componentGroupName>
+    <componentGroupName>Crestfinch Financial</componentGroupName>
   </properties>
   <build>
     <plugins>

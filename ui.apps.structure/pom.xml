@@ -6,8 +6,8 @@
     <!-- P A R E N T  P R O J E C T  D E S C R I P T I O N                      -->
     <!-- ====================================================================== -->
     <parent>
-        <groupId>com.edgefold</groupId>
-        <artifactId>edgefold-aem-cloud</artifactId>
+        <groupId>com.crestfinch</groupId>
+        <artifactId>crestfinch-aem-cloud</artifactId>
         <version>1.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
@@ -15,9 +15,9 @@
     <!-- ====================================================================== -->
     <!-- P R O J E C T  D E S C R I P T I O N                                   -->
     <!-- ====================================================================== -->
-    <artifactId>edgefold-aem-cloud.ui.apps.structure</artifactId>
+    <artifactId>crestfinch-aem-cloud.ui.apps.structure</artifactId>
     <packaging>content-package</packaging>
-    <name>Edgefold Financial - Repository Structure Package</name>
+    <name>Crestfinch Financial - Repository Structure Package</name>
     <description>
         Empty package that defines the structure of the Adobe Experience Manager repository the Code packages in this project deploy into.
         Any roots in the Code packages of this project should have their parent enumerated in the Filters list below.
@@ -37,7 +37,7 @@
                     <filters>
                         <!-- /apps root -->
                         <filter><root>/apps</root></filter>
-                        <filter><root>/apps/edgefold</root></filter>
+                        <filter><root>/apps/crestfinch</root></filter>
                         <!-- Common overlay roots -->
                                                 <filter><root>/apps/sling</root></filter>
                         <filter><root>/apps/cq</root></filter>
@@ -49,7 +49,7 @@
                         <filter><root>/apps/settings</root></filter>
 
                         <!-- DAM folder root, will be created via repoinit -->
-                        <filter><root>/content/dam/edgefold</root></filter>
+                        <filter><root>/content/dam/crestfinch</root></filter>
 
                         <filter><root>/oak:index</root></filter>
 
