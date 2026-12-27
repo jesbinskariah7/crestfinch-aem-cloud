@@ -206,6 +206,15 @@
                 </policy_footer>
             </experiencefragment>
             <container jcr:primaryType="nt:unstructured">
+                <policy_1798325568480
+                    jcr:description="Defines allowed components for Edgefold Financial product pages."
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Product Page Container"
+                    sling:resourceType="wcm/core/components/policy/policy"
+                    components="[/apps/edgefold/components/accordion,/apps/edgefold/components/breadcrumb,/apps/edgefold/components/button,/apps/edgefold/components/container,/apps/edgefold/components/contentfragment,/apps/edgefold/components/download,/apps/edgefold/components/image,/apps/edgefold/components/list,/apps/edgefold/components/separator,/apps/edgefold/components/teaser,/apps/edgefold/components/text,/apps/edgefold/components/title]"
+                    layoutDisabled="false">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                </policy_1798325568480>
                 <policy_1574694950110
                     jcr:description="Allows the template components and defines the component mapping (this configures what components should be automatically created when authors drop assets from the content finder to the page editor)."
                     jcr:primaryType="nt:unstructured"
