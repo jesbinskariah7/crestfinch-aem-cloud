@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:primaryType="cq:Page">
     <jcr:content
-        pageTitle="Crestfinch Financial"
-        jcr:primaryType="cq:PageContent"
-        jcr:title="en"
         cq:contextHubPath="/etc/cloudsettings/default/contexthub"
         cq:contextHubSegmentsPath="/etc/segmentation/contexthub"
+        cq:lastModified="{Date}2026-12-29T13:00:46.196+05:30"
+        cq:lastModifiedBy="admin"
         cq:template="/conf/crestfinch/settings/wcm/templates/page-content"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="en"
         sling:resourceType="crestfinch/components/page"
-    >
+        pageTitle="Crestfinch Financial">
         <root
             jcr:primaryType="nt:unstructured"
             sling:resourceType="crestfinch/components/container"
@@ -19,8 +20,8 @@
                 sling:resourceType="crestfinch/components/container">
                 <title
                     jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/title"
                     jcr:title="Banking made simple"
+                    sling:resourceType="crestfinch/components/title"
                     titleFromPage="false"
                     type="h1"/>
                 <text
@@ -33,12 +34,18 @@
                     sling:resourceType="crestfinch/components/container"
                     layout="responsiveGrid">
                     <teaser
-                        jcr:description="&lt;p>Explore an illustrative account concept in this fictional banking demonstration.&lt;/p>"
+                        jcr:description="&lt;p>Explore an illustrative account concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                        jcr:lastModified="{Date}2026-12-28T04:53:58.140+05:30"
+                        jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Accounts"
                         sling:resourceType="crestfinch/components/teaser"
                         actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
+                        imageFromPageImage="false"
+                        isDecorative="true"
+                        linkTarget="_self"
+                        linkURL="/content/crestfinch/language-masters/en/savings-account"
                         textIsRich="true"
                         titleFromPage="false">
                         <cq:responsive jcr:primaryType="nt:unstructured">
@@ -46,15 +53,32 @@
                                 jcr:primaryType="nt:unstructured"
                                 offset="0"
                                 width="4"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
                         </cq:responsive>
+                        <actions jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                link="/content/crestfinch/language-masters/en/savings-account"
+                                linkTarget="_self"
+                                text="Explore accounts"/>
+                        </actions>
                     </teaser>
                     <cards
-                        jcr:description="&lt;p>Preview an illustrative card concept in this fictional banking demonstration.&lt;/p>"
+                        jcr:description="&lt;p>Preview an illustrative card concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                        jcr:lastModified="{Date}2026-12-28T04:50:29.139+05:30"
+                        jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Cards"
                         sling:resourceType="crestfinch/components/teaser"
                         actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
+                        imageFromPageImage="false"
+                        isDecorative="true"
+                        linkTarget="_self"
+                        linkURL="/content/crestfinch/language-masters/en/credit-card"
                         textIsRich="true"
                         titleFromPage="false">
                         <cq:responsive jcr:primaryType="nt:unstructured">
@@ -62,15 +86,32 @@
                                 jcr:primaryType="nt:unstructured"
                                 offset="0"
                                 width="4"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
                         </cq:responsive>
+                        <actions jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                link="/content/crestfinch/language-masters/en/credit-card"
+                                linkTarget="_self"
+                                text="Explore cards"/>
+                        </actions>
                     </cards>
                     <loans
-                        jcr:description="&lt;p>Review an illustrative loan concept in this fictional banking demonstration.&lt;/p>"
+                        jcr:description="&lt;p>Review an illustrative loan concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                        jcr:lastModified="{Date}2026-12-28T04:51:10.639+05:30"
+                        jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Loans"
                         sling:resourceType="crestfinch/components/teaser"
                         actionsEnabled="{Boolean}true"
                         descriptionFromPage="false"
+                        imageFromPageImage="false"
+                        isDecorative="true"
+                        linkTarget="_self"
+                        linkURL="/content/crestfinch/language-masters/en/personal-loan"
                         textIsRich="true"
                         titleFromPage="false">
                         <cq:responsive jcr:primaryType="nt:unstructured">
@@ -78,7 +119,18 @@
                                 jcr:primaryType="nt:unstructured"
                                 offset="0"
                                 width="4"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
                         </cq:responsive>
+                        <actions jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                link="/content/crestfinch/language-masters/en/personal-loan"
+                                linkTarget="_self"
+                                text="Explore loans"/>
+                        </actions>
                     </loans>
                 </container>
             </container>
