@@ -6,6 +6,7 @@
         <exclude pattern="/content/dam/crestfinch(/.*)?"/>
         <include pattern="/content/dam/crestfinch/jcr:content(/.*)?"/>
         <include pattern="/content/dam/crestfinch/brand(/.*)?"/>
+        <include pattern="/content/dam/crestfinch/banners(/.*)?"/>
     </filter>
     <filter root="/content/dam/crestfinch/asset.jpg" mode="merge"/>
     <filter root="/content/experience-fragments/crestfinch" mode="merge"/>

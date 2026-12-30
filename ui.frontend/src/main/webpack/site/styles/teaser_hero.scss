@@ -1,0 +1,107 @@
+//== Hero Teaser - AEM Style System
+
+.cmp-teaser--hero {
+    .cmp-teaser {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas: "content image";
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        background: $color-off-white;
+        border: 0;
+        border-radius: 1rem;
+        overflow: hidden;
+    }
+
+    .cmp-teaser__content {
+        grid-area: content;
+        min-width: 0;
+        padding: 1rem;
+    }
+
+    .cmp-teaser__image {
+        grid-area: image;
+        min-width: 0;
+
+        .cmp-image__image {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 0.75rem;
+        }
+    }
+
+    .cmp-teaser__pretitle {
+        color: $color-teal;
+        font-size: 0.875rem;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+    }
+
+    .cmp-teaser__title {
+        color: $color-navy;
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        line-height: 1.15;
+        margin: 0 0 1rem;
+    }
+
+    .cmp-teaser__description {
+        font-size: 1.125rem;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .cmp-teaser__action-link {
+        display: inline-block;
+        padding: 0.875rem 1.5rem;
+        background: $color-teal;
+        color: #fff;
+        border-radius: 0.375rem;
+        text-decoration: none;
+        font-weight: 600;
+
+        &:hover {
+            background: $color-navy;
+            color: #fff;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $color-navy;
+            outline-offset: 4px;
+        }
+    }
+
+    @media (min-width: 48rem) {
+        .cmp-teaser {
+            max-width: 75rem;
+            margin-inline: auto;
+        }
+
+        .cmp-teaser__content {
+            height: auto;
+            min-height: 0;
+            align-self: center;
+        }
+    }
+
+    @media (max-width: 47.9375rem) {
+        .cmp-teaser {
+            grid-template-columns: minmax(0, 1fr);
+            grid-template-areas:
+                "content"
+                "image";
+            gap: 1.5rem;
+            padding: 1rem;
+        }
+
+        .cmp-teaser__content {
+            padding: 0;
+        }
+
+        .cmp-teaser__description {
+            font-size: 1rem;
+        }
+    }
+}
