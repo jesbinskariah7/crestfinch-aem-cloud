@@ -28,16 +28,11 @@
             <navigation
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="crestfinch/components/navigation"
+                accessibilityLabel="Primary navigation"
                 collectAllPages="false"
-                skipNavigationRoot="false"
-                structureDepth="1"
                 navigationRoot="/content/crestfinch/language-masters/en"
-                structureStart="2"/>
-            <languagenavigation
-                jcr:primaryType="nt:unstructured"
-                sling:resourceType="crestfinch/components/languagenavigation"
-                navigationRoot="/content/crestfinch/language-masters"
-                structureDepth="2"/>
+                structureDepth="1"
+                structureStart="1"/>
             <search
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="crestfinch/components/search"
