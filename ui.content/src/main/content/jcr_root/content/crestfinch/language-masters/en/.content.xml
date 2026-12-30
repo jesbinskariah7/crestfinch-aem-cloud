@@ -4,7 +4,7 @@
     <jcr:content
         cq:contextHubPath="/etc/cloudsettings/default/contexthub"
         cq:contextHubSegmentsPath="/etc/segmentation/contexthub"
-        cq:lastModified="{Date}2026-12-30T01:56:48.281+05:30"
+        cq:lastModified="{Date}2026-12-30T19:08:11.235+05:30"
         cq:lastModifiedBy="admin"
         cq:template="/conf/crestfinch/settings/wcm/templates/page-content"
         jcr:primaryType="cq:PageContent"
@@ -32,7 +32,7 @@
                         jcr:created="{Date}2026-12-29T19:36:48.526+05:30"
                         jcr:createdBy="admin"
                         jcr:description="&lt;p>Discover a simpler approach to everyday banking. Explore savings accounts, credit cards and personal loans designed around your needs.&lt;/p>&#xd;&#xa;"
-                        jcr:lastModified="{Date}2026-12-29T19:57:38.413+05:30"
+                        jcr:lastModified="{Date}2026-12-30T02:52:08.919+05:30"
                         jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
                         jcr:title="Banking made simple"
@@ -57,105 +57,107 @@
                                 text="Explore accounts"/>
                         </actions>
                     </teaser_276801866>
-                    <teaser
-                        jcr:description="&lt;p>Explore an illustrative account concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
-                        jcr:lastModified="{Date}2026-12-28T04:53:58.140+05:30"
+                    <container
+                        cq:styleIds="[1798624882697]"
+                        jcr:created="{Date}2026-12-30T15:20:50.989+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-30T15:21:18.303+05:30"
                         jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
-                        jcr:title="Accounts"
-                        sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="{Boolean}true"
-                        descriptionFromPage="false"
-                        imageFromPageImage="false"
-                        isDecorative="true"
-                        linkTarget="_self"
-                        linkURL="/content/crestfinch/language-masters/en/savings-account"
-                        textIsRich="true"
-                        titleFromPage="false">
-                        <cq:responsive jcr:primaryType="nt:unstructured">
-                            <default
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="4"/>
-                            <phone
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="12"/>
-                        </cq:responsive>
-                        <actions jcr:primaryType="nt:unstructured">
-                            <item0
-                                jcr:primaryType="nt:unstructured"
-                                link="/content/crestfinch/language-masters/en/savings-account"
-                                linkTarget="_self"
-                                text="Explore accounts"/>
-                        </actions>
-                    </teaser>
-                    <cards
-                        jcr:description="&lt;p>Preview an illustrative card concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
-                        jcr:lastModified="{Date}2026-12-28T04:50:29.139+05:30"
-                        jcr:lastModifiedBy="admin"
-                        jcr:primaryType="nt:unstructured"
-                        jcr:title="Cards"
-                        sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="{Boolean}true"
-                        descriptionFromPage="false"
-                        imageFromPageImage="false"
-                        isDecorative="true"
-                        linkTarget="_self"
-                        linkURL="/content/crestfinch/language-masters/en/credit-card"
-                        textIsRich="true"
-                        titleFromPage="false">
-                        <cq:responsive jcr:primaryType="nt:unstructured">
-                            <default
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="4"/>
-                            <phone
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="12"/>
-                        </cq:responsive>
-                        <actions jcr:primaryType="nt:unstructured">
-                            <item0
-                                jcr:primaryType="nt:unstructured"
-                                link="/content/crestfinch/language-masters/en/credit-card"
-                                linkTarget="_self"
-                                text="Explore cards"/>
-                        </actions>
-                    </cards>
-                    <loans
-                        jcr:description="&lt;p>Review an illustrative loan concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
-                        jcr:lastModified="{Date}2026-12-28T04:51:10.639+05:30"
-                        jcr:lastModifiedBy="admin"
-                        jcr:primaryType="nt:unstructured"
-                        jcr:title="Loans"
-                        sling:resourceType="crestfinch/components/teaser"
-                        actionsEnabled="{Boolean}true"
-                        descriptionFromPage="false"
-                        imageFromPageImage="false"
-                        isDecorative="true"
-                        linkTarget="_self"
-                        linkURL="/content/crestfinch/language-masters/en/personal-loan"
-                        textIsRich="true"
-                        titleFromPage="false">
-                        <cq:responsive jcr:primaryType="nt:unstructured">
-                            <default
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="4"/>
-                            <phone
-                                jcr:primaryType="nt:unstructured"
-                                offset="0"
-                                width="12"/>
-                        </cq:responsive>
-                        <actions jcr:primaryType="nt:unstructured">
-                            <item0
-                                jcr:primaryType="nt:unstructured"
-                                link="/content/crestfinch/language-masters/en/personal-loan"
-                                linkTarget="_self"
-                                text="Explore loans"/>
-                        </actions>
-                    </loans>
+                        sling:resourceType="crestfinch/components/container"
+                        layout="simple">
+                        <title
+                            jcr:created="{Date}2026-12-30T15:17:45.751+05:30"
+                            jcr:createdBy="admin"
+                            jcr:lastModified="{Date}2026-12-30T15:18:17.516+05:30"
+                            jcr:lastModifiedBy="admin"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Explore our products"
+                            sling:resourceType="crestfinch/components/title"
+                            linkTarget="_self"
+                            type="h2"/>
+                        <teaser
+                            cq:styleIds="[1798631050533]"
+                            jcr:description="&lt;p>Explore an illustrative account concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                            jcr:lastModified="{Date}2026-12-30T19:07:47.372+05:30"
+                            jcr:lastModifiedBy="admin"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Accounts"
+                            sling:resourceType="crestfinch/components/teaser"
+                            actionsEnabled="{Boolean}true"
+                            alt="Crestfinch savings account guide and debit card sleeve."
+                            altValueFromDAM="false"
+                            descriptionFromPage="false"
+                            fileReference="/content/dam/crestfinch/products/crestfinch-savings-account.jpg"
+                            imageFromPageImage="false"
+                            isDecorative="false"
+                            linkTarget="_self"
+                            textIsRich="true"
+                            titleFromPage="false"
+                            titleType="h3">
+                            <actions jcr:primaryType="nt:unstructured">
+                                <item0
+                                    jcr:primaryType="nt:unstructured"
+                                    link="/content/crestfinch/language-masters/en/savings-account"
+                                    linkTarget="_self"
+                                    text="Explore accounts"/>
+                            </actions>
+                        </teaser>
+                        <cards
+                            cq:styleIds="[1798631050533]"
+                            jcr:description="&lt;p>Preview an illustrative card concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                            jcr:lastModified="{Date}2026-12-30T19:08:04.641+05:30"
+                            jcr:lastModifiedBy="admin"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Cards"
+                            sling:resourceType="crestfinch/components/teaser"
+                            actionsEnabled="{Boolean}true"
+                            alt="Navy and teal Crestfinch credit cards."
+                            altValueFromDAM="false"
+                            descriptionFromPage="false"
+                            fileReference="/content/dam/crestfinch/products/crestfinch-credit-card.jpg"
+                            imageFromPageImage="false"
+                            isDecorative="false"
+                            linkTarget="_self"
+                            textIsRich="true"
+                            titleFromPage="false"
+                            titleType="h3">
+                            <actions jcr:primaryType="nt:unstructured">
+                                <item0
+                                    jcr:primaryType="nt:unstructured"
+                                    link="/content/crestfinch/language-masters/en/credit-card"
+                                    linkTarget="_self"
+                                    text="Explore cards"/>
+                            </actions>
+                        </cards>
+                        <loans
+                            cq:styleIds="[1798631050533]"
+                            jcr:description="&lt;p>Review an illustrative loan concept in this fictional banking demonstration.&lt;/p>&#xd;&#xa;"
+                            jcr:lastModified="{Date}2026-12-30T19:08:11.229+05:30"
+                            jcr:lastModifiedBy="admin"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Loans"
+                            sling:resourceType="crestfinch/components/teaser"
+                            actionsEnabled="{Boolean}true"
+                            alt="Crestfinch personal loan guide beside a calculator."
+                            altValueFromDAM="false"
+                            descriptionFromPage="false"
+                            fileReference="/content/dam/crestfinch/products/crestfinch-personal-loan.jpg"
+                            imageFromPageImage="false"
+                            isDecorative="false"
+                            linkTarget="_self"
+                            textIsRich="true"
+                            titleFromPage="false"
+                            titleType="h3">
+                            <actions jcr:primaryType="nt:unstructured">
+                                <item0
+                                    jcr:primaryType="nt:unstructured"
+                                    link="/content/crestfinch/language-masters/en/personal-loan"
+                                    linkTarget="_self"
+                                    text="Explore loans"/>
+                            </actions>
+                        </loans>
+                    </container>
                 </container>
             </container>
         </root>
