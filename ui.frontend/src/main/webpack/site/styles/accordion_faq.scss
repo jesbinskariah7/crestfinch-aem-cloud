@@ -1,0 +1,142 @@
+//== FAQ Section
+
+.cmp-container--faq > .cmp-container {
+    max-width: 75rem;
+    margin-inline: auto;
+    padding: 3rem 2rem;
+    box-sizing: border-box;
+
+    > .title {
+        margin-bottom: 1.5rem;
+
+        .cmp-title__text {
+            margin: 0;
+        }
+    }
+
+    @media (max-width: 47.9375rem) {
+        padding: 2rem 1rem;
+    }
+}
+
+//== FAQ Accordion
+
+.cmp-accordion--faq {
+    .cmp-accordion__item {
+        background: #fff;
+        border: 1px solid rgba($color-navy, 0.15);
+        border-radius: 8px;
+
+        & + .cmp-accordion__item {
+            margin-top: 0.75rem;
+        }
+    }
+
+    .cmp-accordion__header {
+        margin: 0;
+    }
+
+    .cmp-accordion__button {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        width: 100%;
+        min-height: 60px;
+        padding: 1.25rem 1.5rem;
+        border: 0;
+        border-radius: 8px;
+        background: transparent;
+        color: $color-navy;
+        font-family: inherit;
+        font-size: 1.0625rem;
+        font-weight: 600;
+        line-height: 1.5;
+        text-align: start;
+        cursor: pointer;
+
+        &:hover {
+            background: rgba($color-teal, 0.05);
+        }
+
+        &:focus-visible {
+            outline: 2px solid $color-teal;
+            outline-offset: -3px;
+        }
+
+        &[aria-expanded="true"] {
+            color: $color-teal;
+
+            .cmp-accordion__icon::after {
+                opacity: 0;
+            }
+        }
+    }
+
+    .cmp-accordion__title {
+        flex: 1;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    //== Plus/minus icon
+
+    .cmp-accordion__icon {
+        position: relative;
+        flex: 0 0 20px;
+        width: 20px;
+        height: 20px;
+        float: none;
+        background: none;
+        color: $color-teal;
+
+        &::before,
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            margin: auto;
+            width: 16px;
+            height: 2px;
+            border: 0;
+            background: currentColor;
+        }
+
+        &::after {
+            transform: rotate(90deg);
+        }
+    }
+
+    //== Answer panel
+
+    .cmp-accordion__panel {
+        padding: 0 1.5rem 1.25rem;
+
+        .cmp-text {
+            color: $color-navy;
+            font-size: 1rem;
+            line-height: 1.7;
+
+            p {
+                margin: 0;
+
+                & + p {
+                    margin-top: 0.75rem;
+                }
+            }
+        }
+    }
+
+    //== Mobile
+
+    @media (max-width: 47.9375rem) {
+        .cmp-accordion__button {
+            padding: 1rem;
+            font-size: 1rem;
+        }
+
+        .cmp-accordion__panel {
+            padding: 0 1rem 1rem;
+        }
+    }
+}
