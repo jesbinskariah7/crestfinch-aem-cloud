@@ -1,133 +1,219 @@
 # Crestfinch Financial
 
-This AEM as a Cloud Service project is the Crestfinch Financial site, built on the Adobe AEM project archetype and Core Components.
+Crestfinch Financial is an AEM as a Cloud Service reference implementation demonstrating a responsive, authorable financial-services website built with Adobe Experience Manager Core Components, editable templates, the Style System and a Webpack-based frontend.
 
-## Modules
+The project demonstrates practical AEM development patterns, reusable component architecture, content management and local development workflows.
 
-The main parts of the template are:
+> **Disclaimer:** Crestfinch Financial is a fictional banking demonstration. It is not a real financial institution and does not offer, process or provide financial products or services.
 
-* [core:](core/README.md) Java bundle containing all core functionality like OSGi services, listeners or schedulers, as well as component-related Java code such as servlets or request filters.
-* [it.tests:](it.tests/README.md) Java based integration tests
-* [ui.apps:](ui.apps/README.md) contains the /apps (and /etc) parts of the project, ie JS&CSS clientlibs, components, and templates
-* [ui.content:](ui.content/README.md) contains sample content using the components from the ui.apps
-* ui.config: contains runmode specific OSGi configs for the project
-* [ui.frontend:](ui.frontend.general/README.md) an optional dedicated front-end build mechanism (general Webpack project)
-* [ui.tests:](ui.tests/README.md) Cypress based UI tests (for other frameworks check [aem-test-samples](https://github.com/adobe/aem-test-samples) repository
-* all: a single content package that embeds all of the compiled modules (bundles and content packages) including any vendor dependencies
-* analyse: this module runs analysis on the project which provides additional validation for deploying into AEMaaCS
+## Website Preview
 
-## How to build
+### Homepage
 
-To build all the modules run in the project root directory the following command with Maven 3:
+![Crestfinch Financial homepage](docs/screenshots/homepage-desktop.png)
 
-    mvn clean install
+### Product Page
 
-To build all the modules and deploy the `all` package to a local instance of AEM, run in the project root directory the following command:
+![Savings Account product page](docs/screenshots/savings-account-desktop.png)
 
-    mvn clean install -PautoInstallSinglePackage
+### Mobile Experience
 
-Or to deploy it to a publish instance, run
+<img src="docs/screenshots/homepage-mobile.png"
+     alt="Crestfinch Financial responsive mobile homepage"
+     width="300"/>
 
-    mvn clean install -PautoInstallSinglePackagePublish
+## Implemented Features
 
-Or alternatively
+### Website Experience
 
-    mvn clean install -PautoInstallSinglePackage -Daem.port=4503
+- Responsive homepage with a hero, product cards and frequently asked questions.
+- Dedicated Savings Account, Credit Card and Personal Loan pages.
+- Reusable header and footer Experience Fragments.
+- Responsive desktop navigation and mobile hamburger menu.
+- Core Search component integration.
+- Branded imagery and favicon.
+- Accessible heading hierarchy, image alternative text and keyboard-operable accordions.
 
-Or to deploy only the bundle to the author, run
+### AEM Development
 
-    mvn clean install -PautoInstallBundle
+- Project-specific proxies extending Adobe Core Components.
+- Editable templates and reusable content policies.
+- Style System-driven component variations.
+- CSS-driven responsive product layouts.
+- Digital Asset Management for brand and product imagery.
+- Experience Fragment integration through page templates.
+- Separate application and content packages using Apache Jackrabbit FileVault.
 
-Or to deploy only a single content package, run in the sub-module directory (i.e `ui.apps`)
+### Development Workflow
 
-    mvn clean install -PautoInstallPackage
+- Maven-based multi-module project architecture.
+- Webpack-based frontend build and AEM client library generation.
+- SCSS-based styling and responsive design.
+- PowerShell utility for selective AEM content package exports.
+- Source-controlled sample content, templates and policies.
 
-## Documentation
+## Technical Architecture
 
-The build process also generates documentation in the form of README.md files in each module directory for easy reference. Depending on the options you select at build time, the content may be customized to your project.
+The project follows the Adobe AEM Maven multi-module architecture.
 
-## Testing
+Adobe Core Components provide the foundation for project-specific component proxies, allowing existing AEM capabilities to be reused without unnecessary custom implementations.
 
-There are three levels of testing contained in the project:
+Editable templates and content policies define the authoring experience. The AEM Style System provides reusable visual variations for homepage heroes, product cards, product sections and FAQ accordions.
 
-### Unit tests
+Experience Fragments provide shared header and footer content, while DAM manages brand and product imagery.
 
-This show-cases classic unit testing of the code contained in the bundle. To
-test, execute:
+The frontend uses SCSS, TypeScript and Webpack to generate AEM client libraries. Application code, OSGi configurations and sample content are packaged separately and assembled through the aggregate package.
 
-    mvn clean test
+## Technology Stack
 
-### Integration tests
+| Technology | Purpose |
+| --- | --- |
+| AEM as a Cloud Service SDK | Local AEM development and authoring |
+| Adobe Core Components | Reusable component foundation |
+| HTL | Server-side component rendering |
+| Java and Sling | AEM backend foundation |
+| OSGi | Service and configuration architecture |
+| Apache Jackrabbit FileVault | AEM content packaging |
+| SCSS | Responsive styling |
+| TypeScript and JavaScript | Frontend development |
+| Webpack | Frontend build and client library generation |
+| Maven | Build and package management |
+| PowerShell | Development workflow automation |
+| Git | Source control |
 
-This allows running integration tests that exercise the capabilities of AEM via
-HTTP calls to its API. To run the integration tests, run:
+## Maven Modules
 
-    mvn clean verify -Plocal
+| Module | Responsibility |
+| --- | --- |
+| `all` | Aggregates application and content packages for installation. |
+| `core` | Java OSGi bundle module and unit testing foundation. |
+| `ui.apps` | AEM components, client libraries and application resources. |
+| `ui.apps.structure` | FileVault repository structure definitions for application packages. |
+| `ui.config` | OSGi configuration package. |
+| `ui.content` | Sample site content, templates, policies, Experience Fragments and DAM assets. |
+| `ui.frontend` | Webpack frontend build using SCSS and TypeScript. |
+| `it.tests` | Integration testing module. |
+| `ui.tests` | Cypress-based UI testing module. |
+| `dispatcher` | Cloud-optimized Dispatcher configuration module. |
 
-Test classes must be saved in the `src/main/java` directory (or any of its
-subdirectories), and must be contained in files matching the pattern `*IT.java`.
+## Local Development
 
-The configuration provides sensible defaults for a typical local installation of
-AEM. If you want to point the integration tests to different AEM author and
-publish instances, you can use the following system properties via Maven's `-D`
-flag.
+### Prerequisites
 
-| Property              | Description                                         | Default value           |
-|-----------------------|-----------------------------------------------------|-------------------------|
-| `it.author.url`       | URL of the author instance                          | `http://localhost:4502` |
-| `it.author.user`      | Admin user for the author instance                  | `admin`                 |
-| `it.author.password`  | Password of the admin user for the author instance  | `admin`                 |
-| `it.publish.url`      | URL of the publish instance                         | `http://localhost:4503` |
-| `it.publish.user`     | Admin user for the publish instance                 | `admin`                 |
-| `it.publish.password` | Password of the admin user for the publish instance | `admin`                 |
+- Adobe AEM as a Cloud Service SDK.
+- A compatible Java Development Kit.
+- Apache Maven.
+- Git.
+- Node.js and npm for standalone frontend development.
 
-The integration tests in this archetype use the [AEM Testing
-Clients](https://github.com/adobe/aem-testing-clients) and showcase some
-recommended [best
-practices](https://github.com/adobe/aem-testing-clients/wiki/Best-practices) to
-be put in use when writing integration tests for AEM.
+The project targets the following AEM SDK API version configured in the root POM:
 
-## Static Analysis
+`2026.11.29643.20261114T000343Z-261000`
 
-The `analyse` module performs static analysis on the project for deploying into AEMaaCS. It is automatically
-run when executing
+The AEM SDK must be obtained separately through authorised Adobe distribution channels.
 
-    mvn clean install
+### Configured Build Toolchain
 
-from the project root directory. Additional information about this analysis and how to further configure it
-can be found here https://github.com/adobe/aemanalyser-maven-plugin
+| Tool | Project configuration |
+| --- | --- |
+| Cloud Manager Java | Java 21 |
+| Maven Java requirement | Java 11 or newer |
+| Java compiler release | 11 |
+| Maven minimum version | 3.3.9 |
+| Frontend Node.js | 16.17.0 |
+| Frontend npm | 8.15.0 |
 
-### UI tests
+These values reflect the project build configuration. Use a JDK compatible with the selected AEM SDK.
 
-They will test the UI layer of your AEM application using Cypress framework.
+### Build the Project
 
-Check README file in `ui.tests` module for more details.
+From the repository root:
 
-Examples of UI tests in different frameworks can be found here: https://github.com/adobe/aem-test-samples
+```sh
+mvn clean install
+```
 
-## ClientLibs
+### Install on Local AEM Author
 
-The frontend module is made available using an [AEM ClientLib](https://helpx.adobe.com/experience-manager/6-5/sites/developing/using/clientlibs.html). When executing the NPM build script, the app is built and the [`aem-clientlib-generator`](https://github.com/wcm-io-frontend/aem-clientlib-generator) package takes the resulting build output and transforms it into such a ClientLib.
+Start the local AEM Author instance on port `4502`, then run:
 
-A ClientLib will consist of the following files and directories:
+```sh
+mvn clean install -PautoInstallSinglePackage
+```
 
-- `css/`: CSS files which can be requested in the HTML
-- `css.txt` (tells AEM the order and names of files in `css/` so they can be merged)
-- `js/`: JavaScript files which can be requested in the HTML
-- `js.txt` (tells AEM the order and names of files in `js/` so they can be merged
-- `resources/`: Source maps, non-entrypoint code chunks (resulting from code splitting), static assets (e.g. icons), etc.
+The Maven installation profile uses the Author connection settings defined in the root POM.
 
-## Simplified Index Management
+### Standalone Frontend Build
 
-If you're building for AEM as a Cloud Service, this project includes a `diff.index` under
-`ui.apps/src/main/content/jcr_root/_oak_index` ([documentation](https://oak-indexing.github.io/oakTools/simplified.html)).
-Packaging it triggers a benign Maven build warning from the `jackrabbit-nodetypes` validator
-(`... is not allowed as child of node with potential default types [nt:folder] ... /oak:index/diff.index`),
-because `/oak:index`'s real node type isn't declared in any content package. It's a known false
-positive and safe to ignore.
+```sh
+cd ui.frontend
+npm ci
+npm run prod
+```
 
-## Maven settings
+## Local Site URLs
 
-The project comes with the auto-public repository configured. To setup the repository in your Maven settings, refer to:
+Once the project is installed on a compatible local AEM Author instance, the following pages are available:
 
-    http://helpx.adobe.com/experience-manager/kb/SetUpTheAdobeMavenRepository.html
+| Page | URL |
+| --- | --- |
+| Homepage | [Open homepage](http://localhost:4502/content/crestfinch/language-masters/en.html) |
+| Savings Account | [Open Savings Account](http://localhost:4502/content/crestfinch/language-masters/en/savings-account.html) |
+| Credit Card | [Open Credit Card](http://localhost:4502/content/crestfinch/language-masters/en/credit-card.html) |
+| Personal Loan | [Open Personal Loan](http://localhost:4502/content/crestfinch/language-masters/en/personal-loan.html) |
+
+These URLs require a running local AEM Author instance. They are not publicly hosted website addresses.
+
+## Development Utilities
+
+### AEM Content Export Utility
+
+The repository includes a PowerShell-based utility designed to simplify selective content exports from a local AEM Author instance.
+
+The utility supports:
+
+- Exporting selected JCR repository paths.
+- Creating local AEM content packages.
+- Configuring package filter roots.
+- Building and downloading content packages.
+- Verifying package operation responses.
+- Supporting a review-driven content synchronisation workflow.
+
+Exported packages can be inspected before intended content changes are incorporated into the project source.
+
+The utility does not automatically overwrite source files, install packages or commit changes.
+
+- [Content export script](scripts/export-aem-content.ps1)
+- [Development utilities guide](docs/crestfinch-development-utilities.md)
+
+## Content Management
+
+The sample website content, editable templates, policies, Experience Fragments and DAM assets are represented in the `ui.content` FileVault package.
+
+Local authoring changes intended for the reference implementation follow a selective workflow:
+
+1. Author and validate content in local AEM.
+2. Export the required repository paths.
+3. Inspect the downloaded package.
+4. Incorporate the intended changes into source control.
+5. Review Git differences and validate the Maven build.
+
+This approach allows the sample website to evolve alongside its component and template implementation while maintaining reviewable source changes.
+
+## Project Scope
+
+This repository contains a content-driven AEM website reference implementation intended for local development and technical demonstration.
+
+The implemented website does not perform real financial transactions or provide banking services.
+
+Build, authoring and visual validation have been performed in a local AEM SDK environment. Production hosting, live financial integrations and Cloud Manager pipeline execution are not claimed as part of this implementation.
+
+## License and Attribution
+
+This project is based on the Adobe AEM Project Archetype and Adobe Core Components.
+
+Refer to [LICENSE](LICENSE) for the repository license and retain applicable third-party copyright notices when redistributing the project.
+
+Adobe and Adobe Experience Manager are trademarks of Adobe.
+
+Crestfinch Financial is a fictional brand created for this technical demonstration.

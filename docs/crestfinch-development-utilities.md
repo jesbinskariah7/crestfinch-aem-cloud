@@ -1,40 +1,41 @@
 # Crestfinch Financial — Development utilities
 
-## Automated AEM content export
+## AEM content export utility
 
-**Status:** Verified on the local AEM as a Cloud Service SDK (29 December 2026).
-**Utility:** `scripts/export-aem-content.ps1` (Windows PowerShell 5.1+).
-**Scope:** Local Author only, `http://localhost:4502`. No additional paid tools.
+- **Utility:** [`scripts/export-aem-content.ps1`](../scripts/export-aem-content.ps1)
+- **Platform:** Windows PowerShell 5.1 or later.
+- **Scope:** Local AEM Author at `http://localhost:4502`.
 
 ### Purpose
 
-Automate repetitive Package Manager operations when exporting authored demo content, Experience Fragments, editable templates, content policies and DAM assets for inspection and source synchronisation. This is separate from Maven-based application packaging and production content publishing.
+The script automates selected AEM Package Manager operations for exporting authored demonstration content, Experience Fragments, editable templates, content policies and DAM assets. It creates a FileVault package, applies explicit JCR filter roots, builds and downloads the package, then verifies the filter definitions in the ZIP. This export is separate from Maven application packaging.
 
-### Implementation
+### Prerequisites and authentication
 
-The PowerShell utility uses the following Package Manager HTTP operations:
+- A running local AEM Author instance reachable at `http://localhost:4502`.
+- An account authorised to create and update packages on that local instance.
+- Windows PowerShell 5.1+, `curl.exe` and the .NET ZIP support used by PowerShell.
 
-| Operation | Endpoint |
+The script prompts for the account password using `Read-Host -AsSecureString`. It constructs a Basic authentication header in process memory and passes it to `curl.exe` through standard input, not as a command-line password or committed file. The connection uses HTTP and is intended for loopback local development only: Base64 is not encryption. Do not expose the local AEM instance, hardcode credentials or use this script against a production environment.
+
+### Supported parameters
+
+| Parameter | Requirement and behavior |
 | --- | --- |
-| Create | `POST /crx/packmgr/service/.json/etc/packages/crestfinch/<name>.zip?cmd=create` |
-| Configure filter roots | `POST /crx/packmgr/update.jsp` |
-| Build | `POST /crx/packmgr/service/.json/etc/packages/crestfinch/<name>.zip?cmd=build` |
-| Download | `GET /etc/packages/crestfinch/<name>.zip` |
-| Verify | Read `META-INF/vault/filter.xml` in the ZIP with .NET ZipArchive; compare with requested roots |
+| `-PackageName` | Required. Exact package name; 1–60 characters, starting with a letter or digit and containing only letters, digits, underscores or hyphens. The package group is fixed to `crestfinch`. |
+| `-Roots` | Required array of explicit JCR roots. Roots must be descendants of `/content/crestfinch`, `/content/dam/crestfinch`, `/content/experience-fragments/crestfinch` or `/conf/crestfinch`. Broad roots and malformed paths are rejected; duplicate roots are removed. |
+| `-Username` | Optional. Change it if the local Author account differs from the script's default local account. |
+| `-Refresh` | Optional switch. Explicitly reuses the named AEM package, replaces its filters and rebuilds it. If a same-named ZIP already exists locally, it is replaced only after the downloaded ZIP passes filter verification. |
 
-Package listing was separately validated with `GET /crx/packmgr/service.jsp?cmd=ls`. The create/update responses supply the actual JCR package path, which is checked against the requested name and group.
+Without `-Refresh`, an existing local ZIP is rejected and a duplicate AEM package is expected to fail at package creation. Names are not automatically timestamped; choose a distinct package name for a new export.
 
-The script prompts for the local password using `Read-Host -AsSecureString`. It constructs a Basic authentication header in process memory and passes the header to curl through its standard input configuration, not a committed file or command-line password. Use this local HTTP setup only for the loopback SDK; Base64 is not encryption. Do not expose the local AEM instance or hardcode credentials.
+### Example
 
-The utility accepts an array of explicit JCR filter roots, limits paths to Crestfinch project subtrees, rejects overly broad or malformed paths, downloads to the Windows Downloads folder, and uses the exact provided package name. The downloaded ZIP is staged and its FileVault filters checked before it is moved to its final filename. It does not extract the ZIP, install packages, modify Maven source files or commit changes. Verify the source diff separately.
-
-### Usage
-
-From the project root in VS Code PowerShell, with local Author running:
+Run from the repository root with local Author available:
 
 ```powershell
 .\scripts\export-aem-content.ps1 `
-    -PackageName "branding-multi-root-test" `
+    -PackageName "brand-content-export" `
     -Roots @(
         "/content/experience-fragments/crestfinch/language-masters/en/site/header/master",
         "/content/crestfinch/language-masters/en/jcr:content",
@@ -42,35 +43,34 @@ From the project root in VS Code PowerShell, with local Author running:
     )
 ```
 
-Output: `%USERPROFILE%\Downloads\branding-multi-root-test.zip`.
+The ZIP is downloaded to `%USERPROFILE%\Downloads\brand-content-export.zip`. The homepage `jcr:content` root intentionally excludes child pages.
 
-This three-root export was successfully validated by the project owner. The filter on the homepage's `jcr:content` intentionally excludes child product pages.
+### Package workflow and verification
 
-The script also provides an explicit `-Refresh` switch to reuse a named existing AEM package, replace its filters, rebuild and replace the local ZIP after verification. This mode is implemented but **not yet confirmed through an end-to-end local test**. Without the switch, existing downloads are rejected and the AEM API will reject a duplicate package name. Package names are not automatically given timestamps.
+The utility creates a package, configures filters through AEM's Package Manager update endpoint, builds the package, downloads the ZIP to a staging file and inspects `META-INF/vault/filter.xml`. It requires successful AEM JSON responses and checks that the returned package path matches the requested package name and group. It also checks the downloaded archive's filter roots against the requested roots and rejects nested filter rules.
 
-### Engineering value and real-world applicability
+HTTP success alone is not treated as package-operation success: the script checks the response's application-level `success` value and reports the returned error message when available. `curl.exe` uses failure reporting, connection and operation timeouts; a failed operation stops the workflow. A missing archive, unreadable ZIP or mismatched filter definition is rejected, and an unverified staged download is not moved to the final filename.
 
-- **Efficiency:** One command replaces manual package creation, root selection, building and downloading.
-- **Repeatability:** Explicit JCR paths and verified filter definitions make exports predictable.
-- **Separation of concerns:** FileVault exports are for authored content; Maven/FileVault builds application artefacts; Cloud Manager deploys application code in AEMaaCS.
-- **Safety:** Scope-limited export, credential hygiene, no implicit installation and no automatic Git writes.
-- **Troubleshooting:** Inspect API success messages and the actual returned package path instead of relying on HTTP status alone. A package creation request can return HTTP 200 with an unsuccessful application-level response, for example when the name already exists.
-- **Portability:** Validate endpoint compatibility on each authorised SDK/environment. The Package Manager update endpoint is implementation-specific and can change; this script is not presented as a production Cloud Service content-management API.
+Package listing was separately checked through the Package Manager service. The consolidated script has been verified for package creation, filter configuration, build, download and ZIP filter inspection on a local AEM SDK. The explicit `-Refresh` path has not been confirmed by an end-to-end test.
 
-For a real AEM project, this pattern can help with controlled development content exports and migration preparation. Production migrations must follow the organisation's permissions, security, content governance and supported Cloud Service migration processes. Do not routinely package sensitive enterprise content into a public source repository.
+### Safety and limitations
 
-### Interview explanation
+- Export roots are limited to the Crestfinch project subtrees; broad or malformed paths are rejected.
+- The script does not extract the ZIP, install AEM packages, modify Maven source files or commit changes.
+- `-Refresh` intentionally changes the filters and rebuilds the named package in local AEM. Use it only when that replacement is intended.
+- The Package Manager update endpoint is implementation-specific. Verify compatibility for an authorised local SDK; this utility is not a production Cloud Service content-management interface.
+- Do not export sensitive content into a public repository.
 
-> I automated local AEM content exports with PowerShell and the Package Manager HTTP endpoints. The script creates a narrow FileVault package, configures multiple JCR roots, builds and downloads it, and verifies the filter XML directly inside the archive. This reduces manual work and allows reproducible development fixtures while keeping content export separate from code deployment. I deliberately kept credentials out of source control and made destructive or replacement behaviour explicit. For Cloud Service, I would assess supported interfaces and access controls before adopting the same approach beyond the local SDK.
+### Selective source synchronisation
 
-### Evidence and references
+For authored changes that should be represented in source:
 
-- Verified individually: list, create, configure filters, build, download, ZIP inspection.
-- Verified consolidated script: single-root header test; download-only test; final multi-root branding export.
-- Pending: repeat export with the explicit `-Refresh` switch; selective source synchronisation and deployment from a clean environment.
-- [Adobe Package Manager — AEM as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developer-tools/package-manager)
-- [Adobe cURL operations — AEM 6.5 (historical API reference; tested locally)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/operations/curl)
-- [Adobe knowledge-base note on Cloud Service package endpoint compatibility](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-24225)
-- [Experience League Community: update.jsp filter configuration](https://experienceleaguecommunities.adobe.com/adobe-experience-manager-sites-8/updating-an-existing-package-through-curl-42099)
+1. Export only the required roots and verify the downloaded package and filter file.
+2. Review the package contents and manually curate the intended changes into the corresponding `ui.content` source.
+3. Inspect the source diff and validate the resulting package before using it.
 
-This section is also intended for the final Crestfinch learning/interview PDF under tooling, FileVault and local development automation.
+The export script itself does not extract content or synchronise repository files. Selective source synchronisation from a clean environment has not been verified end to end; review every source change manually.
+
+### Reference
+
+- [Adobe Package Manager for AEM as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developer-tools/package-manager)
