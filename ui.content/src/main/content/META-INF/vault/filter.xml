@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspaceFilter version="1.0">
-    <filter root="/conf/edgefold" mode="merge"/>
-    <filter root="/content/edgefold" mode="merge"/>
-    <filter root="/content/dam/edgefold" mode="merge">
-        <exclude pattern="/content/dam/edgefold(/.*)?"/>
-        <include pattern="/content/dam/edgefold/jcr:content(/.*)?"/>
+    <filter root="/conf/crestfinch" mode="merge"/>
+    <filter root="/content/crestfinch" mode="merge"/>
+    <filter root="/content/dam/crestfinch" mode="merge">
+        <exclude pattern="/content/dam/crestfinch(/.*)?"/>
+        <include pattern="/content/dam/crestfinch/jcr:content(/.*)?"/>
+        <include pattern="/content/dam/crestfinch/brand(/.*)?"/>
+        <include pattern="/content/dam/crestfinch/banners(/.*)?"/>
+        <include pattern="/content/dam/crestfinch/products(/.*)?"/>
     </filter>
-    <filter root="/content/dam/edgefold/asset.jpg" mode="merge"/>
-    <filter root="/content/experience-fragments/edgefold" mode="merge"/>
+    <filter root="/content/dam/crestfinch/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/crestfinch" mode="merge"/>
 </workspaceFilter>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspaceFilter version="1.0">
-    <filter root="/apps/edgefold/clientlibs"/>
-    <filter root="/apps/edgefold/components"/>
-    <filter root="/apps/edgefold/i18n"/>
-    <filter root="/apps/msm/edgefold_blueprint" mode="merge"/>
+    <filter root="/apps/crestfinch/clientlibs"/>
+    <filter root="/apps/crestfinch/components"/>
+    <filter root="/apps/crestfinch/i18n"/>
+    <filter root="/apps/msm/crestfinch_blueprint" mode="merge"/>
     <filter root="/oak:index/diff.index"/>
 </workspaceFilter>

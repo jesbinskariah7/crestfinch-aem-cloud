@@ -1,27 +1,23 @@
 //== Base
 
-html,
-body {
-    margin: 0;
-    font-size:   $font-size;
-    font-family: $font-family;
-    line-height: $font-height;
-    color:       $color-foreground;
-    background:  $color-background;
-
-    @media (prefers-color-scheme: dark) {
-        color:       $color-foreground-dark;
-        background:  $color-background-dark;
-    }
+html {
+    box-sizing: border-box;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
 
-a {
-    color: $color-link;
-
-    @media (prefers-color-scheme: dark) {
-        color: $color-link-dark;
-    }
+body {
+    margin: 0;
+    min-width: 0;
+    font-size: $font-size;
+    font-family: $font-family;
+    line-height: $font-height;
+    color: $color-foreground;
+    background: $color-background;
 }
 
 button,
@@ -30,4 +26,61 @@ optgroup,
 select,
 textarea {
     font: inherit;
+}
+
+// Keep default rendering off authoring chrome and style published content through
+// Core Component containers.
+.cmp-container {
+    color: $color-foreground;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        margin-top: $spacing-xl;
+        margin-bottom: $spacing-md;
+        color: $color-navy;
+        line-height: 1.2;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 5vw, 3.25rem);
+    }
+
+    h2 {
+        font-size: clamp(1.5rem, 3vw, 2.25rem);
+    }
+
+    h3 {
+        font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    }
+
+    p,
+    ul,
+    ol {
+        margin-top: 0;
+        margin-bottom: $spacing-md;
+    }
+
+    a {
+        color: $color-link;
+        text-decoration-thickness: 0.08em;
+        text-underline-offset: 0.16em;
+
+        &:hover {
+            color: $color-navy;
+        }
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible {
+        outline: 3px solid $color-teal;
+        outline-offset: 3px;
+    }
 }

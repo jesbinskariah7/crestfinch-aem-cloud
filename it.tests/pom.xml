@@ -18,15 +18,15 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.edgefold</groupId>
-        <artifactId>edgefold-aem-cloud</artifactId>
+        <groupId>com.crestfinch</groupId>
+        <artifactId>crestfinch-aem-cloud</artifactId>
         <version>1.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>edgefold-aem-cloud.it.tests</artifactId>
-    <name>Edgefold Financial - Integration Tests</name>
-    <description>Integration Tests for Edgefold Financial</description>
+    <artifactId>crestfinch-aem-cloud.it.tests</artifactId>
+    <name>Crestfinch Financial - Integration Tests</name>
+    <description>Integration Tests for Crestfinch Financial</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

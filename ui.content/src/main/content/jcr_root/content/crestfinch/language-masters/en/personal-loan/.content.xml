@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2027-01-01T02:33:35.854+05:30"
+        cq:lastModifiedBy="admin"
+        cq:template="/conf/crestfinch/settings/wcm/templates/product-page"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Personal Loan"
+        sling:resourceType="crestfinch/components/page">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="crestfinch/components/container"
+            layout="responsiveGrid">
+            <container
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/container"
+                layout="responsiveGrid">
+                <breadcrumb
+                    jcr:created="{Date}2027-01-01T02:10:52.381+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2027-01-01T02:11:29.683+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/breadcrumb"
+                    disableShadowing="false"
+                    hideCurrent="false"
+                    showHidden="false"
+                    startLevel="3"/>
+                <container
+                    cq:styleIds="[1798703193964]"
+                    jcr:created="{Date}2027-01-01T01:58:42.124+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2027-01-01T01:58:42.124+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <title
+                        jcr:created="{Date}2026-12-27T15:28:42.765+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:59:54.834+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Personal Loan"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h1"/>
+                    <text
+                        jcr:created="{Date}2026-12-27T15:28:58.432+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T02:00:22.551+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>Explore how personal loans work and understand the essentials of planning and managing repayments.&lt;/p>&#xd;&#xa;"
+                        textIsRich="{Boolean}true"/>
+                </container>
+                <container_372141802
+                    cq:styleIds="[1798703203831]"
+                    jcr:created="{Date}2027-01-01T02:00:34.303+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2027-01-01T02:00:34.303+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <image
+                        jcr:created="{Date}2027-01-01T02:01:16.332+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T02:33:35.850+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/image"
+                        alt="Crestfinch personal loan guide beside a pen and calculator."
+                        altValueFromDAM="false"
+                        displayPopupTitle="true"
+                        fileReference="/content/dam/crestfinch/products/crestfinch-personal-loan.jpg"
+                        imageFromPageImage="false"
+                        isDecorative="false"
+                        linkTarget="_self"
+                        titleValueFromDAM="true"/>
+                    <title
+                        jcr:created="{Date}2027-01-01T02:03:26.710+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T02:04:11.221+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Plan ahead with confidence"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <features_text
+                        jcr:lastModified="{Date}2027-01-01T02:04:36.000+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>A personal loan provides access to a specified amount of money that is repaid over an agreed period. Understanding borrowing costs and repayment commitments is an important part of financial planning.&lt;/p>&#xd;&#xa;&lt;p>Loan conditions, interest rates and eligibility requirements vary between financial institutions.&lt;/p>&#xd;&#xa;"
+                        textIsRich="{Boolean}true"/>
+                </container_372141802>
+                <container_766310998
+                    cq:styleIds="[1798703222730]"
+                    jcr:created="{Date}2027-01-01T02:06:00.707+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2027-01-01T02:06:00.707+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <features_title
+                        jcr:lastModified="{Date}2027-01-01T02:05:35.633+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Key features"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <eligibility_text
+                        jcr:lastModified="{Date}2027-01-01T02:06:56.984+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;ul>&#xd;&#xa;&lt;li>Borrowing a defined amount of money.&lt;/li>&#xd;&#xa;&lt;li>Repayment over an agreed period.&lt;/li>&#xd;&#xa;&lt;li>Scheduled instalments to support budgeting.&lt;/li>&#xd;&#xa;&lt;li>Clear loan terms and repayment conditions.&lt;/li>&#xd;&#xa;&lt;/ul>&#xd;&#xa;"
+                        textIsRich="{Boolean}true"/>
+                </container_766310998>
+                <container_310688937
+                    cq:styleIds="[1798665360489]"
+                    jcr:created="{Date}2027-01-01T02:07:12.918+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2027-01-01T02:07:12.918+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <eligibility_title
+                        jcr:lastModified="{Date}2027-01-01T02:07:52.996+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="What you need to know"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <accordion
+                        cq:styleIds="[1798665496614]"
+                        jcr:created="{Date}2027-01-01T02:08:02.135+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T02:10:05.309+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/accordion"
+                        headingElement="h3"
+                        id="personal-loan-faq"
+                        singleExpansion="true">
+                        <item_1
+                            cq:panelTitle="How does a personal loan work?"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Item 1"
+                            sling:resourceType="crestfinch/components/container"
+                            layout="responsiveGrid">
+                            <text
+                                jcr:created="{Date}2027-01-01T02:28:05.924+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T02:29:07.490+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>A personal loan provides a specified amount of money that is repaid over an agreed period, according to the lender's terms and conditions.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_1>
+                        <item_2
+                            cq:panelTitle="How are loan repayments calculated?"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Item 2"
+                            sling:resourceType="crestfinch/components/container"
+                            layout="responsiveGrid">
+                            <text
+                                jcr:created="{Date}2027-01-01T02:29:33.310+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T02:29:46.909+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>Repayments typically depend on the borrowed amount, interest rate, repayment period and applicable charges.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_2>
+                        <item_1798749595346
+                            cq:panelTitle="What should I consider before borrowing?"
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="crestfinch/components/container">
+                            <text
+                                jcr:created="{Date}2027-01-01T02:30:08.856+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T02:30:25.754+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>Consider the total borrowing cost, repayment commitments, applicable charges and affordability.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_1798749595346>
+                    </accordion>
+                </container_310688937>
+            </container>
+        </root>
+    </jcr:content>
+</jcr:root>

@@ -1,0 +1,109 @@
+//== Product Card - AEM Style System
+
+.cmp-teaser--product-card {
+    display: flex;
+    min-width: 0;
+
+    .cmp-teaser {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        background: #fff;
+        border: 1px solid rgba($color-navy, 0.15);
+        border-radius: 0.75rem;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .cmp-teaser__image {
+        width: 100%;
+        flex: 0 0 auto;
+        margin: 0;
+        order: -1;
+
+        .cmp-image {
+            display: block;
+            margin: 0;
+        }
+
+        .cmp-image__image {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            border-radius: 0;
+        }
+    }
+
+    .cmp-teaser__content {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        height: auto;
+        min-height: 0;
+        padding: 1.5rem;
+    }
+
+    .cmp-teaser__title {
+        color: $color-navy;
+        font-size: 1.5rem;
+        line-height: 1.3;
+        margin: 0 0 0.75rem;
+    }
+
+    .cmp-teaser__title-link {
+        color: inherit;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .cmp-teaser__description {
+        font-size: 1rem;
+        line-height: 1.6;
+
+        p {
+            margin: 0 0 0.75rem;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .cmp-teaser__action-container {
+        margin-top: auto;
+        padding-top: 1.25rem;
+    }
+
+    .cmp-teaser__action-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: $color-teal;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+
+        &:hover {
+            color: $color-navy;
+        }
+    }
+
+    a:focus-visible {
+        outline: 2px solid $color-navy;
+        outline-offset: 3px;
+    }
+
+    @media (max-width: 47.9375rem) {
+        .cmp-teaser__content {
+            padding: 1.25rem;
+        }
+    }
+}

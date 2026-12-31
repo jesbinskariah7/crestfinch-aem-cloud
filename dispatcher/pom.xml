@@ -7,16 +7,16 @@
     <!-- P A R E N T  P R O J E C T  D E S C R I P T I O N                      -->
     <!-- ====================================================================== -->
     <parent>
-        <groupId>com.edgefold</groupId>
-        <artifactId>edgefold-aem-cloud</artifactId>
+        <groupId>com.crestfinch</groupId>
+        <artifactId>crestfinch-aem-cloud</artifactId>
         <version>1.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>edgefold-aem-cloud.dispatcher.cloud</artifactId>
+    <artifactId>crestfinch-aem-cloud.dispatcher.cloud</artifactId>
     <packaging>pom</packaging>
-    <name>Edgefold Financial - Dispatcher</name>
-    <description>HTTP &amp; Dispatcher configurations for Edgefold Financial</description>
+    <name>Crestfinch Financial - Dispatcher</name>
+    <description>HTTP &amp; Dispatcher configurations for Crestfinch Financial</description>
 
     <build>
         <plugins>

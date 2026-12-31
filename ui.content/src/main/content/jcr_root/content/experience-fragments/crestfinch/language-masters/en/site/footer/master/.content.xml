@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-12-31T01:57:48.473+05:30"
+        cq:lastModifiedBy="admin"
+        cq:tags="[]"
+        cq:template="/conf/crestfinch/settings/wcm/templates/xf-web-variation"
+        cq:xfMasterVariation="{Boolean}true"
+        cq:xfVariantType="web"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Footer"
+        sling:resourceType="crestfinch/components/xfpage">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="crestfinch/components/container"
+            layout="simple">
+            <image
+                jcr:created="{Date}2026-12-31T01:47:19.900+05:30"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2026-12-31T01:49:06.846+05:30"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/image"
+                alt="Crestfinch Financial"
+                altValueFromDAM="false"
+                displayPopupTitle="false"
+                fileReference="/content/dam/crestfinch/brand/crestfinch-logo-reversed.svg"
+                imageFromPageImage="false"
+                isDecorative="false"
+                linkTarget="_self"
+                linkURL="/content/crestfinch/language-masters/en"
+                titleValueFromDAM="false"/>
+            <text_1334676949
+                jcr:created="{Date}2026-12-31T01:49:19.122+05:30"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2026-12-31T01:49:27.048+05:30"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/text"
+                text="&lt;p>Crestfinch Financial is a fictional banking demonstration designed for learning and development. No financial products or services are offered.&lt;/p>&#xd;&#xa;"
+                textIsRich="true"/>
+            <text
+                jcr:lastModified="{Date}2026-12-31T01:57:48.382+05:30"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="crestfinch/components/text"
+                text="&lt;p>© 2026 Crestfinch Financial&lt;/p>&#xd;&#xa;"
+                textIsRich="true"/>
+        </root>
+    </jcr:content>
+</jcr:root>

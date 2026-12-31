@@ -1,16 +1,91 @@
-
 //== XF Footer style, used on page template
 
 footer.experiencefragment {
-    padding: .5em 1em;
-    border-top: 1px solid $color-foreground;
+    padding: 2rem $spacing-md;
+    background: $color-navy;
+    color: $color-off-white;
 
-    @media (prefers-color-scheme: dark) {
-        border-color: $color-foreground-dark;
+    //== Grid layout
+
+    .cmp-experiencefragment--footer > .cmp-container {
+        display: grid;
+        grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+        align-items: center;
+        gap: 1.5rem 3rem;
+        max-width: 75rem;
+        margin-inline: auto;
+
+        > * {
+            min-width: 0;
+        }
     }
 
-    .cmp-separator__horizontal-rule {
-        margin: 0;
-        border: 0;
+    //== Brand logo
+
+    .cmp-experiencefragment--footer > .cmp-container > .image {
+        width: 100%;
+        max-width: 13rem;
+
+        .cmp-image__image {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    //== Footer text
+
+    .cmp-text {
+        color: $color-off-white;
+        font-size: 0.9375rem;
+        line-height: 1.6;
+
+        p {
+            margin: 0;
+
+            & + p {
+                margin-top: $spacing-sm;
+            }
+        }
+    }
+
+    //== Copyright
+
+    .cmp-experiencefragment--footer > .cmp-container > .text + .text {
+        grid-column: 1 / -1;
+        padding-top: 1rem;
+        border-top: 1px solid rgba($color-off-white, 0.2);
+
+        .cmp-text {
+            font-size: 0.8125rem;
+        }
+    }
+
+    //== Links and accessibility
+
+    a {
+        color: $color-off-white;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+
+        &:focus-visible {
+            outline: 2px solid $color-off-white;
+            outline-offset: 4px;
+        }
+    }
+
+    //== Mobile
+
+    @media (max-width: 47.9375rem) {
+        padding: 1.5rem $spacing-md;
+
+        .cmp-experiencefragment--footer > .cmp-container {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.25rem;
+
+            > .image {
+                max-width: 11rem;
+            }
+        }
     }
 }
