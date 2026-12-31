@@ -2,7 +2,7 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:primaryType="cq:Page">
     <jcr:content
-        cq:lastModified="{Date}2026-12-28T04:30:01.087+05:30"
+        cq:lastModified="{Date}2027-01-01T01:55:31.676+05:30"
         cq:lastModifiedBy="admin"
         cq:template="/conf/crestfinch/settings/wcm/templates/product-page"
         jcr:primaryType="cq:PageContent"
@@ -16,79 +16,186 @@
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="crestfinch/components/container"
                 layout="responsiveGrid">
-                <title
-                    jcr:created="{Date}2026-12-27T15:28:42.765+05:30"
+                <breadcrumb
+                    jcr:created="{Date}2027-01-01T01:52:34.386+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:27:42.041+05:30"
+                    jcr:lastModified="{Date}2027-01-01T01:52:34.386+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    jcr:title="Credit Card"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h1"/>
-                <text
-                    jcr:created="{Date}2026-12-27T15:28:58.432+05:30"
+                    sling:resourceType="crestfinch/components/breadcrumb"/>
+                <container
+                    cq:styleIds="[1798703193964]"
+                    jcr:created="{Date}2027-01-01T01:26:39.794+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:27:55.106+05:30"
+                    jcr:lastModified="{Date}2027-01-01T01:26:39.794+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;p>Designed for everyday spending, with convenient payment options and simple account management.&lt;/p>&#xd;&#xa;"
-                    textIsRich="true"/>
-                <title_1528345358
-                    jcr:created="{Date}2026-12-28T04:28:06.492+05:30"
+                    sling:resourceType="crestfinch/components/container">
+                    <title_864759786
+                        jcr:created="{Date}2027-01-01T01:29:28.118+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:29:28.118+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/title"/>
+                    <text
+                        jcr:created="{Date}2027-01-01T01:30:17.108+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:31:14.591+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>Understand how credit cards work, manage everyday spending and build responsible borrowing habits.&lt;/p>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container>
+                <container_1683318923
+                    cq:styleIds="[1798703203831]"
+                    jcr:created="{Date}2027-01-01T01:32:26.421+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:28:28.816+05:30"
+                    jcr:lastModified="{Date}2027-01-01T01:32:26.421+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    jcr:title="Features and benefits"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h2"/>
-                <text_1649544586
-                    jcr:created="{Date}2026-12-28T04:28:36.840+05:30"
+                    sling:resourceType="crestfinch/components/container">
+                    <image
+                        jcr:created="{Date}2027-01-01T01:33:18.215+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:35:27.854+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/image"
+                        alt="Navy and teal Crestfinch Financial credit cards beside a product guide."
+                        altValueFromDAM="false"
+                        displayPopupTitle="true"
+                        fileReference="/content/dam/crestfinch/products/crestfinch-credit-card.jpg"
+                        imageFromPageImage="false"
+                        isDecorative="false"
+                        linkTarget="_self"
+                        titleValueFromDAM="true"/>
+                    <title
+                        jcr:created="{Date}2027-01-01T01:35:45.555+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:36:21.328+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Make informed spending decisions"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <text
+                        jcr:created="{Date}2027-01-01T01:36:38.998+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:37:12.224+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>A credit card allows you to make purchases using an agreed credit limit. It provides flexibility when managing expenses, while requiring careful attention to repayment responsibilities.&lt;/p>&#xd;&#xa;&lt;p>Interest, fees and repayment conditions vary between financial institutions.&lt;/p>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container_1683318923>
+                <container_1930849406
+                    cq:styleIds="[1798703222730]"
+                    jcr:created="{Date}2027-01-01T01:37:27.662+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:28:45.692+05:30"
+                    jcr:lastModified="{Date}2027-01-01T01:37:27.662+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;p>Contactless payments, spending alerts, transaction controls and digital account access.&lt;/p>&#xd;&#xa;"
-                    textIsRich="true"/>
-                <title_1460869017
-                    jcr:created="{Date}2026-12-28T04:28:58.970+05:30"
+                    sling:resourceType="crestfinch/components/container">
+                    <title_1528345358
+                        jcr:created="{Date}2026-12-28T04:28:06.492+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:39:39.497+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Key features"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <text_1649544586
+                        jcr:created="{Date}2026-12-28T04:28:36.840+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:40:25.716+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;ul>&#xd;&#xa;&lt;li>Access to an agreed credit limit.&lt;/li>&#xd;&#xa;&lt;li>Convenient payment options for everyday purchases.&lt;/li>&#xd;&#xa;&lt;li>Monthly statements to track spending.&lt;/li>&#xd;&#xa;&lt;li>Tools for managing repayment responsibilities.&lt;/li>&#xd;&#xa;&lt;/ul>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container_1930849406>
+                <container_1171748667
+                    cq:styleIds="[1798665360489]"
+                    jcr:created="{Date}2027-01-01T01:40:36.240+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:29:07.031+05:30"
+                    jcr:lastModified="{Date}2027-01-01T01:40:36.240+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    jcr:title="Eligibility"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h2"/>
-                <text_1044527489
-                    jcr:created="{Date}2026-12-28T04:29:15.677+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:29:21.575+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;p>Illustrative eligibility criteria, subject to identity verification and credit assessment.&lt;/p>&#xd;&#xa;"
-                    textIsRich="true"/>
-                <separator
-                    jcr:created="{Date}2026-12-28T04:29:38.503+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:29:38.503+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/separator"/>
-                <text_1106536624
-                    jcr:created="{Date}2026-12-28T04:29:45.658+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-28T04:30:01.083+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;p>Fictional product for demonstration purposes only.&lt;/p>&#xd;&#xa;"
-                    textIsRich="true"/>
+                    sling:resourceType="crestfinch/components/container">
+                    <title_1460869017
+                        jcr:created="{Date}2026-12-28T04:28:58.970+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:41:26.781+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="What you need to know"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <accordion
+                        cq:styleIds="[1798665496614]"
+                        jcr:created="{Date}2027-01-01T01:41:39.881+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T01:42:45.826+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/accordion"
+                        headingElement="h3"
+                        id="credit-card-faq"
+                        singleExpansion="true">
+                        <item_1
+                            cq:panelTitle="How does a credit card work?"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Item 1"
+                            sling:resourceType="crestfinch/components/container"
+                            layout="responsiveGrid">
+                            <text
+                                jcr:created="{Date}2027-01-01T01:54:06.262+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T01:54:11.061+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>A credit card allows you to borrow funds up to an agreed credit limit. Purchases are recorded on your statement and must be repaid according to the card's terms.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_1>
+                        <item_2
+                            cq:panelTitle="What is a credit limit?"
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Item 2"
+                            sling:resourceType="crestfinch/components/container"
+                            layout="responsiveGrid">
+                            <text
+                                jcr:created="{Date}2027-01-01T01:55:07.615+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T01:55:13.302+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>A credit limit is the maximum amount of credit available on a card, subject to the provider's conditions.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_2>
+                        <item_1798747936889
+                            cq:panelTitle="What happens if I miss a payment?"
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="crestfinch/components/container">
+                            <text
+                                jcr:created="{Date}2027-01-01T01:55:27.251+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2027-01-01T01:55:31.671+05:30"
+                                jcr:lastModifiedBy="admin"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="crestfinch/components/text"
+                                text="&lt;p>A credit limit is the maximum amount of credit available on a card, subject to the provider's conditions.&lt;/p>&#xd;&#xa;"
+                                textIsRich="true"/>
+                        </item_1798747936889>
+                    </accordion>
+                </container_1171748667>
             </container>
         </root>
     </jcr:content>

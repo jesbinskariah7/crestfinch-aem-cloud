@@ -2,7 +2,7 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:primaryType="cq:Page">
     <jcr:content
-        cq:lastModified="{Date}2026-12-27T21:41:53.476+05:30"
+        cq:lastModified="{Date}2027-01-01T00:33:15.133+05:30"
         cq:lastModifiedBy="admin"
         cq:template="/conf/crestfinch/settings/wcm/templates/product-page"
         jcr:primaryType="cq:PageContent"
@@ -16,108 +16,169 @@
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="crestfinch/components/container"
                 layout="responsiveGrid">
-                <title
-                    jcr:created="{Date}2026-12-27T15:28:42.765+05:30"
+                <breadcrumb
+                    jcr:created="{Date}2026-12-31T13:26:49.170+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T15:28:49.848+05:30"
+                    jcr:lastModified="{Date}2026-12-31T18:56:52.566+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h1"/>
-                <text
-                    jcr:created="{Date}2026-12-27T15:28:58.432+05:30"
+                    sling:resourceType="crestfinch/components/breadcrumb"
+                    disableShadowing="false"
+                    hideCurrent="false"
+                    showHidden="false"
+                    startLevel="3"/>
+                <container
+                    cq:styleIds="[1798703193964]"
+                    jcr:created="{Date}2026-12-31T16:17:01.203+05:30"
                     jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T15:32:12.277+05:30"
+                    jcr:lastModified="{Date}2026-12-31T16:17:01.203+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;p>A simple way to manage your everyday savings and work towards your financial goals.&lt;/p>&#xd;&#xa;"
-                    textIsRich="true"/>
-                <title_1945664383
-                    jcr:created="{Date}2026-12-27T15:32:23.635+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T15:32:34.998+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    jcr:title="Account features"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h2"/>
-                <text_312549668
-                    jcr:created="{Date}2026-12-27T15:32:40.213+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T15:33:21.082+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/text"
-                    text="&lt;ul>&#xd;&#xa;&lt;li>Digital account management&lt;/li>&#xd;&#xa;&lt;li> Savings goal tracking&lt;/li>&#xd;&#xa;&lt;li> Transaction history&lt;/li>&#xd;&#xa;&lt;li> Account alerts&lt;/li>&#xd;&#xa;&lt;/ul>&#xd;&#xa;"
-                    textIsRich="true"/>
-                <title_1436146786
-                    jcr:created="{Date}2026-12-27T21:31:58.677+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T21:32:11.440+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    jcr:title="Frequently asked questions"
-                    sling:resourceType="crestfinch/components/title"
-                    linkTarget="_self"
-                    type="h2"/>
-                <accordion
-                    jcr:created="{Date}2026-12-27T21:35:47.409+05:30"
-                    jcr:createdBy="admin"
-                    jcr:lastModified="{Date}2026-12-27T21:39:18.570+05:30"
-                    jcr:lastModifiedBy="admin"
-                    jcr:primaryType="nt:unstructured"
-                    sling:resourceType="crestfinch/components/accordion"
-                    singleExpansion="false">
-                    <item_1
-                        cq:panelTitle="Can I open a savings account?"
+                    sling:resourceType="crestfinch/components/container">
+                    <title
+                        jcr:created="{Date}2026-12-27T15:28:42.765+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:30:19.357+05:30"
+                        jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
-                        jcr:title="Item 1"
-                        sling:resourceType="crestfinch/components/container"
-                        layout="responsiveGrid">
-                        <text
-                            jcr:created="{Date}2026-12-27T21:40:02.206+05:30"
-                            jcr:createdBy="admin"
-                            jcr:lastModified="{Date}2026-12-27T21:41:09.937+05:30"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h1"/>
+                    <text
+                        jcr:created="{Date}2026-12-27T15:28:58.432+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:28:53.789+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>Discover a simple way to understand everyday banking, organise your money and build your savings.&lt;/p>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container>
+                <container_264390517
+                    cq:styleIds="[1798703203831]"
+                    jcr:created="{Date}2026-12-31T16:31:46.734+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2026-12-31T16:31:46.734+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <image
+                        jcr:created="{Date}2026-12-31T13:27:58.587+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:31:17.746+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/image"
+                        alt="Crestfinch savings account guide and debit card sleeve"
+                        altValueFromDAM="false"
+                        displayPopupTitle="true"
+                        fileReference="/content/dam/crestfinch/products/crestfinch-savings-account.jpg"
+                        imageFromPageImage="false"
+                        isDecorative="false"
+                        linkTarget="_self"
+                        titleValueFromDAM="true"/>
+                    <title_907926701
+                        jcr:created="{Date}2026-12-31T13:28:04.472+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:31:35.141+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Make saving a habit"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <text_1734017938
+                        jcr:created="{Date}2026-12-31T13:28:11.141+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:31:58.651+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;p>A savings account provides a familiar way to set money aside while maintaining access to your funds. It can support everyday budgeting, short-term goals and longer-term saving habits.&lt;/p>&#xd;&#xa;&lt;p>Account conditions, interest and withdrawal arrangements vary between financial institutions.&lt;/p>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container_264390517>
+                <container_460745262
+                    cq:styleIds="[1798703222730]"
+                    jcr:created="{Date}2026-12-31T16:34:14.791+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2026-12-31T16:34:14.791+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <title_1962907537
+                        jcr:created="{Date}2026-12-31T13:28:22.137+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:32:27.538+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Key features"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <text_1044692579
+                        jcr:created="{Date}2026-12-31T15:32:55.430+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:33:20.019+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/text"
+                        text="&lt;ul>&#xd;&#xa;&lt;li>Everyday access to your savings.&lt;/li>&#xd;&#xa;&lt;li>Support for short-term and long-term saving goals.&lt;/li>&#xd;&#xa;&lt;li>Potential to earn interest on deposited funds.&lt;/li>&#xd;&#xa;&lt;li>Tools for organising and tracking money.&lt;/li>&#xd;&#xa;&lt;/ul>&#xd;&#xa;"
+                        textIsRich="true"/>
+                </container_460745262>
+                <container_326951084
+                    cq:styleIds="[1798665360489]"
+                    jcr:created="{Date}2026-12-31T16:35:19.191+05:30"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2026-12-31T16:35:19.191+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="crestfinch/components/container">
+                    <title_204050820
+                        jcr:created="{Date}2026-12-31T15:38:46.890+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2026-12-31T15:39:26.994+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="What you need to know"
+                        sling:resourceType="crestfinch/components/title"
+                        linkTarget="_self"
+                        type="h2"/>
+                    <accordion
+                        cq:styleIds="[1798665496614]"
+                        jcr:created="{Date}2026-12-31T15:28:09.873+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2027-01-01T00:33:15.129+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="crestfinch/components/accordion"
+                        headingElement="h3"
+                        singleExpansion="true">
+                        <item_1798711780085
+                            cq:panelTitle="How does a savings account earn interest?"
+                            jcr:lastModified="{Date}2026-12-31T15:43:23.758+05:30"
                             jcr:lastModifiedBy="admin"
                             jcr:primaryType="nt:unstructured"
                             sling:resourceType="crestfinch/components/text"
-                            text="&lt;p>This is a fictional banking demonstration. Real accounts cannot be opened.&lt;/p>&#xd;&#xa;"
+                            text="&lt;p>Interest is calculated according to the account's applicable rate, balance and calculation method.&lt;/p>&#xd;&#xa;"
                             textIsRich="true"/>
-                    </item_1>
-                    <item_2
-                        cq:panelTitle="Can I manage my account online?"
-                        jcr:primaryType="nt:unstructured"
-                        jcr:title="Item 2"
-                        sling:resourceType="crestfinch/components/container"
-                        layout="responsiveGrid">
-                        <text
-                            jcr:created="{Date}2026-12-27T21:40:10.302+05:30"
-                            jcr:createdBy="admin"
-                            jcr:lastModified="{Date}2026-12-27T21:41:34.391+05:30"
+                        <item_1798711784925
+                            cq:panelTitle="Can I withdraw money from a savings account?"
+                            jcr:lastModified="{Date}2026-12-31T15:43:43.304+05:30"
                             jcr:lastModifiedBy="admin"
                             jcr:primaryType="nt:unstructured"
                             sling:resourceType="crestfinch/components/text"
-                            text="&lt;p>This demonstration showcases digital banking features without supporting real transactions.&lt;/p>&#xd;&#xa;"
+                            text="&lt;p>Withdrawal availability depends on the account terms and any applicable restrictions.&lt;/p>&#xd;&#xa;"
                             textIsRich="true"/>
-                    </item_2>
-                    <item_1798387715500
-                        cq:panelTitle="Is my personal information required?"
-                        jcr:primaryType="nt:unstructured"
-                        sling:resourceType="crestfinch/components/container">
-                        <text
-                            jcr:created="{Date}2026-12-27T21:40:17.966+05:30"
-                            jcr:createdBy="admin"
-                            jcr:lastModified="{Date}2026-12-27T21:41:53.469+05:30"
+                        <item_1798711787827
+                            cq:panelTitle="What are typical account requirements?"
+                            jcr:lastModified="{Date}2026-12-31T15:43:53.426+05:30"
                             jcr:lastModifiedBy="admin"
                             jcr:primaryType="nt:unstructured"
                             sling:resourceType="crestfinch/components/text"
-                            text="&lt;p>No personal or banking information is required to explore this demonstration.&lt;/p>&#xd;&#xa;"
+                            text="&lt;p>Requirements vary between providers and may include identity verification, eligibility criteria and minimum balance conditions.&lt;/p>&#xd;&#xa;"
                             textIsRich="true"/>
-                    </item_1798387715500>
-                </accordion>
+                    </accordion>
+                </container_326951084>
             </container>
         </root>
     </jcr:content>
